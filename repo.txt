@@ -1,0 +1,18 @@
+echo "# student_management_30_12_26" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/AbdushShakur13/student_management_30_12_26.git
+git push -u origin main
+
+
+python -m venv .venv
+.venv/Scripts/activate
+pip install -r .\requirements.txt
+uvicorn main:app --reload
+
+
+Git: AaviJit
+Git: cmealamin@gmail.com
+     P:Jgpi@4048
